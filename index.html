@@ -1,0 +1,65 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ToastMaker — Генератор тостов</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">🥂   Toast<span>Maker</span></div>
+        <div class="subtitle">Искусство красивых тостов</div>
+    </header>
+
+    <main>
+        <section class="generator">
+            <div class="icon">✨  </div>
+            <h1>Создай свой тост</h1>
+            <p>Пусть каждое поздравление будет особенным</p>
+
+            <label for="name">Имя человека</label>
+            <input id="name" type="text" placeholder="Например, Александр">
+
+            <label for="occasion">Повод</label>
+            <select id="occasion">
+                <option value="birthday">День рождения</option>
+                <option value="wedding">Свадьба</option>
+                <option value="newyear">Новый год</option>
+                <option value="party">Просто застолье</option>
+            </select>
+
+            <label for="style">Стиль тоста</label>
+            <select id="style">
+                <option value="funny">Смешной</option>
+                <option value="warm">Душевный</option>
+                <option value="serious">Серьёзный</option>
+                <option value="creative">Необычный</option>
+            </select>
+
+<label for="length">Длина тоста</label>
+<select id="length">
+    <option value="short">Короткий</option>
+    <option value="medium">Средний</option>
+    <option value="long">Длинный</option>
+</select>
+           <button id="generate">✨   Создать тосты</button>
+
+<div id="result" class="result hidden">
+    <h2>🥂   Твои варианты тостов</h2>
+
+    <div id="toastList">
+        <p id="toastText"></p>
+    </div>
+
+    <button id="copy" class="copy">Скопировать тосты</button>
+</div>
+</section>
+    </main>
+
+    <footer>ToastMaker © 2026</footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
