@@ -4,10 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>ToastMaker — Генератор тостов</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
-
     <header>
         <div class="logo">🥂   Toast<span>Maker</span></div>
         <div class="subtitle">Искусство красивых тостов</div>
@@ -21,6 +20,13 @@
 
             <label for="name">Имя человека</label>
             <input id="name" type="text" placeholder="Например, Александр">
+
+            <label for="address">Обращение</label>
+            <select id="address">
+                <option value="name">Просто имя</option>
+                <option value="dear">Дорогой / Дорогая</option>
+                <option value="respected">Уважаемый / Уважаемая</option>
+            </select>
 
             <label for="occasion">Повод</label>
             <select id="occasion">
@@ -36,30 +42,43 @@
                 <option value="warm">Душевный</option>
                 <option value="serious">Серьёзный</option>
                 <option value="creative">Необычный</option>
+                <option value="romantic">Романтичный</option>
+                <option value="ceremonial">Торжественный</option>
+                <option value="original">Оригинальный</option>
             </select>
 
-<label for="length">Длина тоста</label>
-<select id="length">
-    <option value="short">Короткий</option>
-    <option value="medium">Средний</option>
-    <option value="long">Длинный</option>
-</select>
-           <button id="generate">✨   Создать тосты</button>
+            <label for="length">Длина тоста</label>
+            <select id="length">
+                <option value="short">Короткий</option>
+                <option value="medium">Средний</option>
+                <option value="long">Длинный</option>
+            </select>
 
-<div id="result" class="result hidden">
-    <h2>🥂   Твои варианты тостов</h2>
+            <button id="generate">✨   Создать тосты</button>
 
-    <div id="toastList">
-        <p id="toastText"></p>
-    </div>
+            <div id="result" class="result hidden">
+                <h2>🥂   Твои варианты тостов</h2>
+                <div id="toastList"></div>
+                <button id="more" class="secondary">Ещё варианты</button>
+                <button id="copy" class="copy">Скопировать все тосты</button>
+            </div>
 
-    <button id="copy" class="copy">Скопировать тосты</button>
-</div>
-</section>
+            <div class="own-toast">
+                <h2>✍️   Свой тост</h2>
+                <textarea id="customToast" placeholder="Напиши здесь собственное поздравление..."></textarea>
+                <button id="saveCustom" class="secondary">Добавить в избранное</button>
+            </div>
+
+            <div class="favorites">
+                <h2>⭐   Избранное</h2>
+                <p class="hint">Здесь хранятся твои любимые поздравления.</p>
+                <div id="favoritesList"></div>
+            </div>
+        </section>
     </main>
 
     <footer>ToastMaker © 2026</footer>
 
-    <script src="script.js"></script>
+    <script src="script.js?v=2"></script>
 </body>
 </html>

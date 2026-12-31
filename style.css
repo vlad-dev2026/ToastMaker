@@ -38,13 +38,13 @@ main {
     flex: 1;
     display: flex;
     justify-content: center;
-    align-items: center;
+    align-items: flex-start;
     padding: 25px 15px;
 }
 
 .generator {
     width: 100%;
-    max-width: 480px;
+    max-width: 560px;
     background: #1b1b1b;
     border: 1px solid #554323;
     border-radius: 20px;
@@ -78,7 +78,7 @@ label {
     font-size: 14px;
 }
 
-input, select {
+input, select, textarea {
     width: 100%;
     padding: 14px;
     background: #292929;
@@ -87,16 +87,17 @@ input, select {
     border-radius: 9px;
     outline: none;
     font-size: 15px;
+    font-family: Arial, sans-serif;
 }
 
-input:focus, select:focus {
+input:focus, select:focus, textarea:focus {
     border-color: #d6ad55;
 }
 
 button {
     width: 100%;
     padding: 15px;
-    margin-top: 25px;
+    margin-top: 18px;
     border: none;
     border-radius: 9px;
     background: linear-gradient(135deg, #e4bd70, #a77a2e);
@@ -120,22 +121,81 @@ button:hover {
     border-radius: 12px;
 }
 
-.result h2 {
+.result h2, .own-toast h2, .favorites h2 {
     color: #e4bd70;
     font-size: 19px;
     margin-bottom: 15px;
 }
 
-.result p {
-    line-height: 1.7;
-    color: #eee;
+.toast-card, .favorite-card {
+    padding: 16px;
+    margin-top: 13px;
+    background: #1b1b1b;
+    border: 1px solid #554323;
+    border-radius: 10px;
 }
 
-.result .copy {
-    margin-top: 18px;
+.toast-card p, .favorite-card p {
+    line-height: 1.7;
+    color: #eee;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+.card-actions {
+    display: flex;
+    gap: 8px;
+    margin-top: 12px;
+}
+
+.card-actions button {
+    width: auto;
+    flex: 1;
+    margin: 0;
+    padding: 10px 8px;
+    font-size: 13px;
+}
+
+.secondary {
     background: #34302a;
     color: #e4bd70;
     border: 1px solid #80632e;
+}
+
+.copy {
+    background: #34302a;
+    color: #e4bd70;
+    border: 1px solid #80632e;
+}
+
+.own-toast, .favorites {
+    margin-top: 30px;
+    padding-top: 25px;
+    border-top: 1px solid #484038;
+}
+
+textarea {
+    min-height: 110px;
+    resize: vertical;
+    line-height: 1.5;
+}
+
+.hint {
+    color: #999;
+    font-size: 13px;
+    margin-bottom: 12px;
+}
+
+.remove-button {
+    background: #34302a;
+    color: #d6ad55;
+    border: 1px solid #554323;
+}
+
+.empty-message {
+    color: #888;
+    font-size: 14px;
+    padding: 10px 0;
 }
 
 .hidden {
@@ -156,5 +216,9 @@ footer {
 
     h1 {
         font-size: 23px;
+    }
+
+    .card-actions button {
+        font-size: 12px;
     }
 }
